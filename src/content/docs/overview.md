@@ -43,3 +43,9 @@ This attack is also known as Predictable Resource Location, File Enumeration, Di
 - [Interpreting Results](/feroxbuster-docs/interpreting-results/): Learn how to interpret the results displayed by feroxbuster
 - [Examples](/feroxbuster-docs/examples/): See examples and demos of feroxbuster's available features
 - [Frequently Asked Questions](/feroxbuster-docs/faq/): Get answers to common questions and issues
+
+## Further Reading
+
+For an independent, hands-on walkthrough of Feroxbuster during authorized web application assessments, see [Feroxbuster: Fast, Recursive Directory Bruteforcing for Web Hacking](https://en.hackita.it/articoli/feroxbuster/). It covers installation, recursive discovery, filtering, scan management, Burp Suite integration, and defensive considerations.
+
+This is an external community resource; its inclusion does not imply review, endorsement, or affiliation by the Feroxbuster maintainers.
